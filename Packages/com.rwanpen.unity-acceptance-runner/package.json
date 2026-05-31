@@ -1,0 +1,25 @@
+{
+  "name": "com.rwanpen.unity-acceptance-runner",
+  "version": "0.1.0",
+  "displayName": "Unity Acceptance Runner",
+  "description": "Command-file driven Unity Editor automation and lightweight visual acceptance checks.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Unity Acceptance Runner Contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "editor",
+    "automation",
+    "acceptance",
+    "testing",
+    "screenshots"
+  ],
+  "samples": [
+    {
+      "displayName": "Basic Acceptance",
+      "description": "A self-contained acceptance command that renders temporary objects and writes a markdown report.",
+      "path": "Samples~/BasicAcceptance"
+    }
+  ]
+}
